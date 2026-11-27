@@ -1,6 +1,11 @@
 const posts = [
   {
     type: 'album',
+    mediaUrl: 'instagram/black_friday.jpg',
+    permalink: 'https://www.instagram.com/p/DgPRZJ1llAz/?img_index=1'
+  },
+  {
+    type: 'album',
     mediaUrl: 'instagram/mini_tote.jpeg',
     permalink: 'https://www.instagram.com/p/Df6OpKYnJoR/?hl=en&img_index=1'
   },
@@ -13,11 +18,6 @@ const posts = [
     type: 'album',
     mediaUrl: 'instagram/cd_release.jpg',
     permalink: 'https://www.instagram.com/p/DesRDA5nOu8/?img_index=1'
-  },
-  {
-    type: 'album',
-    mediaUrl: 'instagram/single_streaming.jpg',
-    permalink: 'https://www.instagram.com/p/DeZRo-bHE7t/?img_index=1'
   },
   {
     type: 'video',
